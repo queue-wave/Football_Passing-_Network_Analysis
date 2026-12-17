@@ -1,5 +1,4 @@
-# Football_Passing-_Network_Analysis# Football Passing Network Analysis
-
+# Football_Passing-_Network_Analysis
 **Individual Player Performance Evaluation in Football Using Passing Network Analysis and Centrality Measures**
 
 An interactive Streamlit dashboard that turns [StatsBomb open data](https://github.com/statsbomb/open-data) into passing networks and evaluates individual players with graph-theory centrality measures.
